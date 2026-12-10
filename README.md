@@ -96,5 +96,4 @@ Las salidas se escriben en `resultados\` (no versionada).
 
 ## Estado
 
-Versión del sistema **1.4.4**, modelos **1.3.0**. Los textos en quechua son un borrador pendiente de validación por
-hablantes nativos.
+Versión del sistema **1.4.4**, modelos **1.3.0**. 
