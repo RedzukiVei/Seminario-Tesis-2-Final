@@ -1,0 +1,21 @@
+numpy>=1.24,<2.1
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+opencv-python-headless>=4.8
+matplotlib>=3.8
+pytest>=7.0
+tensorflow==2.17.*    # CNN y TFLite. En Windows usar Python 3.10–3.12 (CPU)
+lime>=0.2             # XAI
+scikit-image>=0.22    # superpíxeles para LIME
+streamlit==1.40.2     # demo (1.60 falla al servir imágenes: error ASGI de su servidor Starlette)
+cryptography>=42      # registro cifrado de casos
+fpdf2>=2.7            # reporte PDF
+openpyxl>=3.1         # planillas de Eyes-defy-anemia
+xlrd>=2.0
+
+# Servidor de sincronización (UC-07, RF10, RF13)
+fastapi==0.115.6
+uvicorn==0.32.1
+python-multipart==0.0.20
+httpx==0.28.1

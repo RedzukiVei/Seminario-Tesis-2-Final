@@ -1,0 +1,13 @@
+{
+  "version": "v1.1.0",
+  "tipo": "colorimetrico_mlp",
+  "tam": 224,
+  "preproc": "ninguno",
+  "interpolacion": "nearest",
+  "umbral_final": 0.24116218090057373,
+  "auc_oof": 0.7463709677419356,
+  "sens_global": 0.8588709677419355,
+  "esp_global": 0.47,
+  "datos": "CP-AnemiC (Ghana), un archivo por grupo/ni\u00f1o",
+  "fecha": "2026-11-30"
+}

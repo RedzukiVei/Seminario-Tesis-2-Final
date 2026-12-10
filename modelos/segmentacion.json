@@ -1,0 +1,9 @@
+{
+  "version": "v1.3.0",
+  "tam": 320,
+  "umbral": 0.5,
+  "iou_cv": 0.7105475638725123,
+  "dice_cv": 0.825852502760113,
+  "datos": "Eyes-defy-anemia (adultos, Italia e India; captura con dispositivo de aumento)",
+  "fecha": "2026-11-30"
+}

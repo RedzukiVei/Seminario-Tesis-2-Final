@@ -1,0 +1,33 @@
+{
+  "_nota": "Textos nuevos de la app móvil. Se escriben solo en español; mientras no haya traducción validada al quechua (CP-22/CP-23), la app los muestra en español.",
+  "es": {
+    "nuevo_tamizaje": "Nuevo tamizaje",
+    "historial": "Historial de casos",
+    "administracion": "Administración",
+    "consentimiento": "El cuidador dio su consentimiento informado",
+    "falta_consentimiento": "Marque el consentimiento antes de tomar la foto.",
+    "tomar_foto": "Tomar foto",
+    "galeria": "Elegir de la galería",
+    "analizando": "Analizando…",
+    "ver_explicacion": "¿Dónde miró el modelo?",
+    "calculando_explicacion": "Calculando la explicación…",
+    "pendientes": "casos por sincronizar",
+    "version_modelos": "Modelos",
+    "tiempos": "Tiempos",
+    "repetir_foto": "Tomar otra foto",
+    "ingresar_pin": "PIN del establecimiento (mínimo 4 caracteres)",
+    "pin_incorrecto": "PIN incorrecto.",
+    "abrir": "Abrir",
+    "cancelar": "Cancelar",
+    "sin_casos": "Aún no hay casos guardados.",
+    "sincronizado": "Sincronizado",
+    "no_sincronizado": "Pendiente de sincronizar",
+    "sincronizar": "Sincronizar ahora",
+    "total": "Total",
+    "lectura": "Lectura de la foto",
+    "clasificacion": "Clasificación",
+    "calidad": "Control de calidad",
+    "explicacion_tiempo": "Explicación"
+  },
+  "qu": {}
+}

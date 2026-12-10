@@ -1,0 +1,36 @@
+name: tamizaje_anemia
+description: "Tamizaje de anemia infantil por la conjuntiva palpebral (prototipo de tesis): app Android sin conexión."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  tflite_flutter: ^0.12.1
+  image: ^4.5.0
+  image_picker: ^1.2.4
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.6
+  http: ^1.6.0
+  crypto: ^3.0.8
+  cryptography: ^2.9.0
+  uuid: ^4.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  path_provider_platform_interface: ^2.1.2
+  plugin_platform_interface: ^2.1.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/i18n.json
+    - assets/i18n_movil.json
+    - assets/modelos/
+    - assets/ejemplo/

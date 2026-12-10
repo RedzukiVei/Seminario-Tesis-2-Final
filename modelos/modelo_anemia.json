@@ -1,0 +1,11 @@
+{
+  "version": "v1.0.0",
+  "preproc": "ninguno",
+  "tam": 224,
+  "umbral_final": 0.201201930642128,
+  "auc_oof": 0.5904233870967741,
+  "sens_global": 0.8306451612903226,
+  "esp_global": 0.245,
+  "datos": "CP-AnemiC (Ghana), un archivo por grupo/ni\u00f1o",
+  "fecha": "2026-11-28"
+}

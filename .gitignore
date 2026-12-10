@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Las imágenes del dataset están en la carpeta padre (fuera del repositorio).
+# Modelos pesados: no se versionan (.tflite sí, por ser liviano y el artefacto desplegable)
+*.keras
+*.h5
+resultados/cache/
+casos_locales/
+!modelos/modelo_color_rf.joblib
+resultados/*.tflite
+resultados/externa/predicciones.csv
+calibraciones/
+casos_locales/
+resultados/respaldo_seg256/
+resultados/figuras/segmentacion/
+resultados/cache/
+.claude/
+# App móvil: copias generadas por scripts/12 y 11, y salidas de compilación de Flutter
+movil/assets/modelos/
+movil/assets/ejemplo/
+movil/assets/i18n.json
+movil/test/referencias/
+movil/build/
+movil/.dart_tool/
+# Servidor de sincronización: datos y claves locales
+servidor/almacen/
+
+
+# casos de prueba de la demo
+casos_video/
+# salidas de los scripts de entrenamiento y evaluación (se regeneran)
+resultados/
